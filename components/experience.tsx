@@ -5,8 +5,23 @@ import { motion } from 'motion/react';
 
 const experiences = [
   {
+    title: 'Revenue Platform Engineer',
+    date: 'May 2026-Present',
+    location: null,
+    company: 'SHI International',
+    companyUrl: 'https://www.shi.com',
+    logo: '',
+    logoClass: '',
+    description:
+      'Full-stack software engineering responsible for mission-critical internal applications that power workflows, service delivery, and analytics across the SOS department.',
+    bullets: [
+      'UI/UX design and prototyping with Figma',
+      'App development with Next.js, TanStack, Azure',
+    ],
+  },
+  {
     title: 'Creative Director & Lead Developer',
-    date: 'Jan 2023–Present',
+    date: 'Jan 2023–April 2026',
     location: null,
     company: 'National Public Affairs',
     companyUrl: 'https://www.natpublicaffairs.com/',
